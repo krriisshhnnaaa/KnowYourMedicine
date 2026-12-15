@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "KnowYourMedicine"
 include(":app")
+include(":frontend")
